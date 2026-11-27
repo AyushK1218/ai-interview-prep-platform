@@ -187,8 +187,8 @@ ai-interview-prep-platform/
 │       │   └── file.middleware.js         # Resume file upload handling
 │       ├── models/
 │       │   ├── user.model.js             # User account model
-│       │   │   ├── blacklist.model.js    # Revoked JWT records
-│       │   │   └── interviewReport.model.js # Saved interview reports
+│       │   ├── blacklist.model.js        # Revoked JWT records
+│       │   └── interviewReport.model.js  # Saved interview reports
 │       ├── routes/
 │       │   ├── auth.routes.js             # /api/auth endpoints
 │       │   └── inteview.routes.js         # /api/interview endpoints
