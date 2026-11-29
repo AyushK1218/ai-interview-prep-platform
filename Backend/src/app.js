@@ -39,8 +39,11 @@ app.get("/", (req, res) => {
     res.send("Backend service is up and running")
 })
 
-
 app.use("/api/auth", authRouter)
 app.use("/api/interview", interviewRouter)
+
+app.get("/*path", (req, res) => {
+    res.status(404).json({message: "Not Served"});
+});
 
 module.exports = app;

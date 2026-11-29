@@ -14,6 +14,6 @@ services:
       JWT_SECRET: ${JWT_SECRET}
       FRONTEND_URL: ${FRONTEND_URL}
       GOOGLE_GENAI_API_KEY: ${GOOGLE_GENAI_API_KEY}
-      PUPPETEER_EXECUTABLE_PATH: /usr/bin/chromium-browser
+      PUPPETEER_EXECUTABLE_PATH: /usr/bin/chromium-headless-shell
       PUPPETEER_SKIP_DOWNLOAD: "true"
     restart: unless-stopped
